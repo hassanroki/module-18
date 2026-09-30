@@ -39,5 +39,5 @@ Follow these step-by-step instructions to clone, set up, and run the project loc
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/hassanroki/module-18.git](https://github.com/hassanroki/module-18.git)
-cd module-18
+git clone [https://github.com/hassanroki/localstorage-crud.git](https://github.com/hassanroki/localstorage-crud.git)
+cd localstorage-crud
